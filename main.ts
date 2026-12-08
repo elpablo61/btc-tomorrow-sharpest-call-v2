@@ -7,7 +7,7 @@ import { join } from "node:path";
 // decision as traders front-run it; today's $48,267 high is the next magnet.
 // Dead if BTC breaks below $46,050 (just under today's $46,067 low).
 const entry =
-  "Tomorrow BTC climbs to $49,100 as traders front-run the Fed rate decision and buy into the $48,267 high. The call is dead if BTC breaks below $46,050.";
+  "Tomorrow BTC breaks today's $48,267 high and runs to $49,100 as traders front-run the Fed rate decision and buy the breakout. Invalidated the moment BTC trades below $46,050.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
